@@ -1,0 +1,5 @@
+node app.js
+npm init -y
+npm run start
+npm i nodemon 9yeniden yeniden baslatmayaq deye )
+npm i nodemon --save-dev yaxud -g(globala yuklemek)
